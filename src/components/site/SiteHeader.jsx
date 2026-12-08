@@ -13,7 +13,7 @@ export function SiteHeader() {
           <span className="h-2.5 w-2.5 rounded-full bg-primary dot-glow-violet transition-transform duration-300 group-hover:scale-125" />
           <span className="font-label-lg text-label-lg uppercase tracking-wider text-on-surface">
             Umair Ahmed
-            <span className="hidden xl:inline"> // Frontend Developer</span>
+            <span className="hidden xl:inline"> // Web Developer</span>
           </span>
         </Link>
 

@@ -16,7 +16,7 @@ export function SiteFooter() {
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div>
             <span className="block font-headline-sm text-headline-sm font-bold text-on-surface">
-              Umair Ahmed // Frontend Developer
+              Umair Ahmed // Web Developer
             </span>
             <p className="mt-1 font-body-sm text-body-sm text-on-surface-variant">
               React JS • Tailwind CSS • Figma • Sialkot, Pakistan
