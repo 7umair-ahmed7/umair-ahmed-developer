@@ -9,19 +9,19 @@ import { EXPERIENCE, PROFILE, WORK_PROJECTS } from "@/data/portfolio";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Umair Ahmed — Frontend Developer (React JS & Tailwind CSS)" },
+      { title: "Umair Ahmed — Web Developer" },
       {
         name: "description",
         content:
-          "Frontend developer from Sialkot, Pakistan building responsive websites and web apps with React JS, Tailwind CSS and Figma.",
+          "Web developer from Sialkot, Pakistan building responsive websites, e-commerce stores, and web apps with WordPress, Shopify, and React JS.",
       },
       {
         property: "og:title",
-        content: "Umair Ahmed — Building responsive web experiences in React",
+        content: "Umair Ahmed — Building responsive web experiences in WordPress, Shopify and React",
       },
       {
         property: "og:description",
-        content: "Projects, skills and internship experience of frontend developer Umair Ahmed.",
+        content: "Projects, skills and internship experience of web developer Umair Ahmed.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,37 +35,41 @@ const METRICS = [
     label: "Projects",
     icon: "code",
     tone: "text-primary",
-    value: "6+",
+    value: "25+",
     unit: "Built",
-    text: "React and JavaScript apps plus responsive website clones, all on GitHub.",
+    text: "WordPress sites, custom themes, responsive web clones, and React/JS apps on GitHub.",
   },
   {
-    label: "Internship",
+    label: "Experience",
     icon: "work",
     tone: "text-secondary-fixed",
-    value: "6",
-    unit: "Months",
-    text: "Remote frontend developer intern at Ezitech Institute (Jan – Jun 2025).",
+    value: "1+",
+    unit: "Year",
+    text: "Hands-on web development and remote internships at Ezitech Institute & Innova Corex.",
   },
   {
     label: "Core Stack",
     icon: "deployed_code",
     tone: "text-primary",
-    value: "React",
-    unit: "JS",
-    text: "Component-based UIs styled with Tailwind CSS and designed in Figma.",
+    value: "Web",
+    unit: "Dev",
+    text: "Full website & store development using WordPress, Shopify, and React JS.",
   },
   {
     label: "Deployment",
     icon: "rocket_launch",
     tone: "text-secondary-fixed",
-    value: "Vercel",
-    unit: "Live",
-    text: "Projects shipped to live URLs with Git and GitHub version control.",
+    value: "Live",
+    unit: "Shipped",
+    text: "Deployed on Vercel & shared hosting with DNS setup, migration, and Git version control.",
   },
 ];
 
 const STACK = [
+  "WordPress",
+  "Shopify",
+  "WooCommerce",
+  "Elementor",
   "HTML5",
   "CSS3",
   "JavaScript",
@@ -83,19 +87,19 @@ const PILLARS = [
     icon: "devices",
     tone: "text-primary",
     title: "Responsive First",
-    text: "Layouts built with Flexbox, Grid and media queries that look right on phones, tablets and desktops.",
+    text: "Layouts built with Flexbox, Grid, and media queries that adapt seamlessly across phones, tablets, and desktops.",
   },
   {
     icon: "palette",
     tone: "text-secondary-fixed",
-    title: "Figma to Code",
-    text: "Turning Figma designs into clean, reusable React components that match the design closely.",
+    title: "Figma to Website",
+    text: "Converting Figma wireframes and UI/UX designs into pixel-accurate WordPress, Shopify, and React interfaces.",
   },
   {
     icon: "school",
     tone: "text-primary",
-    title: "Always Learning",
-    text: "Currently learning to build custom WordPress themes for dynamic, content-driven websites.",
+    title: "CMS & Custom Themes",
+    text: "Building custom WordPress themes, WooCommerce stores, and tailored Shopify sections for scalable websites.",
   },
 ];
 
@@ -107,7 +111,7 @@ function Home() {
         <div className="flex max-w-5xl flex-col items-start gap-6">
           <div className="inline-flex flex-wrap items-center gap-2.5 rounded-2xl sm:rounded-full border border-outline-variant/40 bg-surface-container/60 px-3.5 py-1.5 font-label-md text-label-md text-on-surface-variant backdrop-blur-md">
             <Icon name="terminal" className="text-[15px] text-secondary-fixed" />
-            <span>Frontend Developer • React JS • Tailwind CSS • Figma</span>
+            <span>Web Developer • WordPress • Shopify • React JS</span>
             <span className="text-label-sm text-outline">|</span>
             <span className="flex items-center gap-1 text-secondary-fixed">
               <span className="h-1.5 w-1.5 rounded-full bg-secondary-fixed" />
@@ -115,14 +119,11 @@ function Home() {
             </span>
           </div>
           <h1 className="font-display text-headline-lg-mobile leading-none font-extrabold tracking-tight text-on-surface md:text-display">
-            Hi, I'm Umair. <br className="hidden md:block" />I build{" "}
-            <span className="text-gradient-hero">responsive</span> <br />
-            websites in React.
+            Hi, I'm Umair. <br className="hidden md:block" />I build  
+            <span className="text-gradient-hero"> fast, responsive</span> websites<br />
           </h1>
           <p className="max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
-            A passionate frontend developer from Sialkot, Pakistan, skilled in HTML, CSS, Tailwind
-            CSS, JavaScript, React JS and Figma — with a strong eye for responsive design and modern
-            UI/UX principles.
+            Web Developer with 1+ year of hands-on experience crafting custom WordPress websites, Shopify storefronts, and modern React.js web applications—from Figma UI/UX designs to live deployment.
           </p>
           <div className="flex flex-wrap items-center gap-4 pt-4">
             <a
@@ -212,8 +213,7 @@ function Home() {
             </h2>
           </div>
           <p className="max-w-md font-body-md text-body-md text-on-surface-variant">
-            A few things I've built — from React apps to responsive website clones made during my
-            internship.
+            A few things I've built — from WordPress sites and custom themes to React apps and responsive web clones.
           </p>
         </div>
         <div className="flex flex-col gap-12">
@@ -329,7 +329,7 @@ function Home() {
                 Clean code, careful details.
               </h3>
               <p className="mt-3 font-body-md text-body-md text-on-surface-variant">
-                Always eager to learn and committed to delivering high-quality, user-friendly work.
+                Focused on building responsive, user-friendly websites across WordPress, Shopify, and React.
               </p>
               <Link
                 to="/skills"
@@ -377,9 +377,7 @@ function Home() {
                 {EXPERIENCE[0].company} • {EXPERIENCE[0].place}
               </p>
               <p className="mt-4 font-body-md text-body-md leading-relaxed text-on-surface-variant">
-                Built and deployed responsive website clones — Avo, Cafedine and Hepta — under
-                mentorship, learning layout design, interactivity and professional development
-                practices.
+                Completed remote internships in WordPress and Frontend Web Development at Innova Corex Institute and Ezitech Institute — building custom WordPress themes, e-commerce stores, and responsive web applications.
               </p>
             </div>
             <div className="flex items-center gap-4 lg:col-span-4 lg:justify-end">
@@ -395,7 +393,7 @@ function Home() {
                   {PROFILE.name}
                 </div>
                 <div className="font-body-sm text-body-sm text-outline">
-                  Internship Certificate • 2025
+                  Web Developer • Certified Intern
                 </div>
                 <Link
                   to="/about"
@@ -456,17 +454,16 @@ function HomeContact() {
           </div>
           <h2 className="font-headline-lg text-headline-lg-mobile font-bold text-on-surface md:text-headline-lg">
             Let's work together. <br />
-            <span className="text-primary">Frontend Developer — React JS</span>
+            <span className="text-primary">Web Developer — WordPress, Shopify &amp; React</span>
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
-            Need a responsive website, a React app, or a Figma design turned into code? Send me a
-            message and tell me about your project.
+            Need a custom WordPress website, a Shopify store, a React web app, or a Figma design turned into code? Send me a message and tell me about your project.
           </p>
           <div className="flex flex-col gap-3 pt-2 font-label-md text-label-md text-on-surface-variant">
             {[
-              "React JS & Tailwind CSS web apps",
-              "Responsive websites with HTML, CSS & JavaScript",
-              "Figma designs converted into clean code",
+              "WordPress & WooCommerce websites and custom themes",
+              "Shopify storefronts & custom responsive sections",
+              "React JS & Tailwind CSS web apps + Figma to Code",
             ].map((t) => (
               <div key={t} className="flex items-center gap-3">
                 <Icon name="check_circle" className="text-[18px] text-primary" />
@@ -533,6 +530,8 @@ function HomeContact() {
                   Project Focus
                 </label>
                 <select id="scope" name="scope" className="field bg-surface-container">
+                  <option value="wordpress">WordPress / WooCommerce Website</option>
+                  <option value="shopify">Shopify Store Development</option>
                   <option value="react">React JS Web App</option>
                   <option value="website">Responsive Website (HTML / CSS / JS)</option>
                   <option value="figma">Figma Design to Code</option>
@@ -554,6 +553,7 @@ function HomeContact() {
                   className="field"
                 />
               </div>
+             
               {error && (
                 <p role="alert" className="font-body-sm text-body-sm text-error">
                   {error}
@@ -570,6 +570,10 @@ function HomeContact() {
                   className={`text-[18px] ${sending ? "animate-spin" : ""}`}
                 />
               </button>
+               <p className="text-center font-label-sm text-label-sm text-outline">
+                      {/* Your details are only used to reply to you. */}
+                      Note: This form is currently under testing. Kindly contact on WhatsApp or email.
+                    </p>
             </form>
           )}
         </div>

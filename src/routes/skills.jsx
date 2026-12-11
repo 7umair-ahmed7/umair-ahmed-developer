@@ -4,16 +4,16 @@ import { Icon } from "@/components/site/Icon";
 export const Route = createFileRoute("/skills")({
   head: () => ({
     meta: [
-      { title: "Skills & Process — Umair Ahmed, Frontend Developer" },
+      { title: "Skills & Process — Umair Ahmed, Web Developer" },
       {
         name: "description",
         content:
-          "Umair Ahmed's frontend skills, tools and step-by-step process from Figma design to a live Vercel site.",
+          "Umair Ahmed's web development skills, tools, and step-by-step process across WordPress, Shopify, React JS, and Figma.",
       },
       { property: "og:title", content: "Skills & Process — Umair Ahmed" },
       {
         property: "og:description",
-        content: "HTML, CSS, JavaScript, React JS, Tailwind CSS, Figma, Git, GitHub and Vercel.",
+        content: "WordPress, Shopify, React JS, JavaScript, Tailwind CSS, Figma, Git, GitHub, and Vercel.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -23,10 +23,10 @@ export const Route = createFileRoute("/skills")({
 });
 
 const STATS = [
-  { v: "React JS", l: "Main Framework", tone: "text-secondary-fixed" },
-  { v: "Tailwind", l: "Styling of Choice", tone: "text-primary" },
-  { v: "Figma", l: "Design & Prototyping", tone: "text-secondary-fixed" },
-  { v: "Vercel", l: "Deployment", tone: "text-primary" },
+  { v: "WordPress", l: "CMS & Custom Themes", tone: "text-secondary-fixed" },
+  { v: "Shopify", l: "E-Commerce Stores", tone: "text-primary" },
+  { v: "React JS", l: "Frontend Framework", tone: "text-secondary-fixed" },
+  { v: "Figma", l: "UI/UX & Prototyping", tone: "text-primary" },
 ];
 
 const PILLARS = [
@@ -35,29 +35,29 @@ const PILLARS = [
     icon: "code",
     cyan: true,
     glow: "bg-primary/5",
-    title: "Frontend Development",
-    text: "Building interactive, component-based interfaces with modern JavaScript and React.",
+    title: "CMS & E-Commerce",
+    text: "Building custom websites, online stores, and tailored themes on WordPress and Shopify.",
     items: [
-      ["HTML5 & CSS3", "Semantic markup and modern, maintainable styles"],
-      ["JavaScript (ES6+)", "DOM manipulation, events and API requests"],
-      ["React JS", "Components, props, state and hooks"],
-      ["Tailwind CSS", "Fast, consistent utility-first styling"],
+      ["WordPress Development", "Custom themes, template files, Elementor & plugin integration"],
+      ["WooCommerce", "Complete WordPress online stores and product layouts"],
+      ["Shopify Development", "Store setup, theme customization & responsive sections"],
+      ["Deployment & Hosting", "Shared hosting, domain/DNS setup & website migration"],
     ],
-    footL: "Focus",
-    footR: "Interactive UIs",
+    footL: "Platforms",
+    footR: "WordPress & Shopify",
   },
   {
     n: "02",
     icon: "palette",
     cyan: false,
     glow: "bg-secondary-fixed/5",
-    title: "UI/UX & Responsive Design",
-    text: "Clean, intuitive interfaces that adapt to every screen size and follow modern UI/UX principles.",
+    title: "Frontend & UI/UX",
+    text: "Interactive, responsive web interfaces designed in Figma and built with modern frontend tools.",
     items: [
-      ["Figma", "Wireframes, layouts and design hand-off"],
-      ["Responsive Web Design", "Flexbox, Grid and media queries"],
-      ["Visual Hierarchy", "Readable type, spacing and clear calls to action"],
-      ["Attention to Detail", "Matching designs closely, pixel by pixel"],
+      ["React JS & JavaScript (ES6+)", "Components, state, hooks, DOM & REST APIs"],
+      ["HTML5, CSS3 & Tailwind CSS", "Semantic markup, Flexbox, Grid & utility styling"],
+      ["Figma UI/UX Design", "Wireframes, interactive prototypes & design-to-code"],
+      ["Responsive Web Design", "Mobile-first layouts tested across all screen sizes"],
     ],
     footL: "Standard",
     footR: "Mobile to Desktop",
@@ -68,15 +68,15 @@ const PILLARS = [
     cyan: true,
     glow: "bg-primary/10",
     title: "Tools & Workflow",
-    text: "A professional workflow for tracking changes, collaborating and shipping projects live.",
+    text: "A structured workflow for version control, live deployment, and reliable project delivery.",
     items: [
-      ["Git & GitHub", "Version control and public code repositories"],
-      ["Vercel", "Deploying projects to live URLs"],
-      ["WordPress", "Currently learning custom theme development"],
-      ["Soft Skills", "Problem-solving, quick learning, time management"],
+      ["Git & GitHub", "Version control, clean commits & public repositories"],
+      ["Vercel & Live Hosting", "Deploying frontend apps and live websites"],
+      ["Cross-Browser QA", "Layout polish, speed checks & responsive debugging"],
+      ["Soft Skills", "Problem-solving, attention to detail, quick learning"],
     ],
     footL: "Workflow",
-    footR: "Code to Live Site",
+    footR: "Idea to Live Site",
   },
 ];
 
@@ -85,50 +85,66 @@ const PHASES = [
     n: "01",
     word: "One",
     title: "Understand",
-    text: "Learn what the website or app needs to do, who will use it and what pages and features it needs.",
-    tags: ["Goals", "Pages & Features", "References"],
-    out: "A clear list of pages and features",
+    text: "Clarify your goals, target audience, required pages, and whether WordPress, Shopify, or React fits best.",
+    tags: ["Goals", "Platform Choice", "Pages & Features"],
+    out: "A clear roadmap and tech stack plan",
   },
   {
     n: "02",
     word: "Two",
     title: "Design in Figma",
-    text: "Plan the layout and look in Figma — or work from your existing design — before writing code.",
-    tags: ["Wireframes", "Layout", "Responsive Plan"],
-    out: "Approved design to build from",
+    text: "Create clean wireframes and UI layouts in Figma — or work directly from your existing brand design.",
+    tags: ["Wireframes", "UI/UX Layout", "Responsive Plan"],
+    out: "Approved design ready for development",
   },
   {
     n: "03",
     word: "Three",
     title: "Build",
-    text: "Turn the design into clean HTML, CSS, JavaScript or React components styled with Tailwind CSS.",
-    tags: ["React JS", "Tailwind CSS", "JavaScript"],
-    out: "Working site with reusable components",
+    text: "Develop the site using custom WordPress themes/Elementor, Shopify sections, or React JS & Tailwind CSS.",
+    tags: ["WordPress", "Shopify", "React JS & Tailwind"],
+    out: "Working website or online store",
   },
   {
     n: "04",
     word: "Four",
     title: "Test & Refine",
-    text: "Check every page on phones, tablets and desktops, fix layout issues and polish the interactions.",
-    tags: ["Responsive Testing", "Bug Fixes", "Polish"],
-    out: "A site that works on every screen",
+    text: "Test every page across phones, tablets, and desktops, refine responsiveness, and polish interactions.",
+    tags: ["Responsive Testing", "Bug Fixes", "UI Polish"],
+    out: "Smooth experience on every screen",
   },
   {
     n: "05",
     word: "Five",
     title: "Deploy",
-    text: "Push the code to GitHub and deploy it on Vercel so it's live and easy to update.",
-    tags: ["Git & GitHub", "Vercel", "Live URL"],
-    out: "Live website + GitHub repository",
+    text: "Configure domain & DNS, deploy to Vercel or live hosting, and push clean code to GitHub.",
+    tags: ["Domain & DNS", "Vercel / Hosting", "Git & GitHub"],
+    out: "Live website + clean handoff",
   },
 ];
 
 const TOOLS = [
   {
+    ab: "Wp",
+    name: "WordPress",
+    badge: "CMS & Themes",
+    text: "Custom theme development, template hierarchy, Elementor, WooCommerce, and plugin integration.",
+    k: "Used in",
+    v: "Waiwant & B-Writes",
+  },
+  {
+    ab: "Sh",
+    name: "Shopify",
+    badge: "E-Commerce",
+    text: "Store setup, theme customization, custom responsive sections, and product catalogs.",
+    k: "Focus",
+    v: "Online Stores",
+  },
+  {
     ab: "Re",
     name: "React JS",
-    badge: "Main Framework",
-    text: "Components, props, state and hooks for interactive apps like the Notepad app.",
+    badge: "Frontend",
+    text: "Component-based interfaces, state management, and hooks for modern web apps.",
     k: "Used in",
     v: "Notepad App",
   },
@@ -136,15 +152,15 @@ const TOOLS = [
     ab: "Tw",
     name: "Tailwind CSS",
     badge: "Styling",
-    text: "Utility-first styling for fast, consistent and responsive interfaces.",
+    text: "Utility-first styling for fast, consistent, and responsive user interfaces.",
     k: "Used in",
-    v: "React projects",
+    v: "React Projects",
   },
   {
     ab: "Js",
     name: "JavaScript",
     badge: "ES6+",
-    text: "DOM manipulation, events, API requests and dynamic rendering.",
+    text: "DOM manipulation, interactive UI modules, REST API integration, and dynamic logic.",
     k: "Used in",
     v: "Quiz & Weather",
   },
@@ -152,41 +168,25 @@ const TOOLS = [
     ab: "Ht",
     name: "HTML5 & CSS3",
     badge: "Foundations",
-    text: "Semantic markup, Flexbox, Grid and media queries for responsive layouts.",
+    text: "Semantic markup, Flexbox, CSS Grid, and media queries for responsive layouts.",
     k: "Used in",
-    v: "Website clones",
+    v: "Website Clones",
   },
   {
     ab: "Fg",
     name: "Figma",
-    badge: "Design",
-    text: "Layouts, wireframes and turning designs into accurate code.",
-    k: "Role",
-    v: "UI/UX planning",
+    badge: "UI/UX Design",
+    text: "Wireframing, prototyping, and converting complete UI designs into live websites.",
+    k: "Used in",
+    v: "Waiwant UI/UX",
   },
   {
     ab: "Gt",
-    name: "Git & GitHub",
-    badge: "Version Control",
-    text: "Tracking every change and sharing code in public repositories.",
+    name: "Git, GitHub & Vercel",
+    badge: "Deploy & VCS",
+    text: "Version control, live deployment on Vercel, shared hosting, and domain/DNS setup.",
     k: "Profile",
     v: "7umair-ahmed7",
-  },
-  {
-    ab: "Vc",
-    name: "Vercel",
-    badge: "Deployment",
-    text: "Deploying projects to live URLs, as practiced during the internship.",
-    k: "Live projects",
-    v: "5",
-  },
-  {
-    ab: "Wp",
-    name: "WordPress",
-    badge: "Learning",
-    text: "Currently learning to build custom WordPress themes for content-driven sites.",
-    k: "Status",
-    v: "In progress",
   },
 ];
 
@@ -195,31 +195,31 @@ const ARTIFACTS = [
     icon: "devices",
     tone: "text-primary",
     title: "Responsive Website",
-    text: "A site that looks and works great on phones, tablets and desktops.",
+    text: "A fast, mobile-friendly site or store that looks sharp on phones, tablets, and desktops.",
     foot: "Tested on every screen",
     footTone: "text-secondary-fixed",
   },
   {
     icon: "code",
     tone: "text-secondary-fixed",
-    title: "Clean Source Code",
-    text: "Readable, organized code with reusable components that's easy to update later.",
-    foot: "Hosted on GitHub",
+    title: "Clean Setup & Code",
+    text: "Well-structured WordPress/Shopify builds or modular React code that's easy to maintain.",
+    foot: "Organized & scalable",
     footTone: "text-primary",
   },
   {
     icon: "rocket_launch",
     tone: "text-primary",
     title: "Live Deployment",
-    text: "Your project deployed online with a live link you can share right away.",
-    foot: "Deployed on Vercel",
+    text: "Deployed online with domain/DNS configured on Vercel or hosting, ready to share.",
+    foot: "Launch-ready URL",
     footTone: "text-secondary-fixed",
   },
   {
     icon: "forum",
     tone: "text-secondary-fixed",
     title: "Clear Communication",
-    text: "Regular updates on progress and quick responses to feedback and changes.",
+    text: "Regular progress updates and quick turnaround on feedback and revisions.",
     foot: "You're always in the loop",
     footTone: "text-primary",
   },
@@ -256,11 +256,11 @@ function Skills() {
           </span>
         </div>
         <h1 className="font-headline-lg text-headline-lg-mobile leading-tight tracking-tight text-on-surface md:text-headline-lg">
-          The skills, tools and process behind every website I build.
+          The skills, platforms and process behind every website I build.
         </h1>
         <p className="max-w-2xl font-body-lg text-body-lg text-on-surface-variant">
-          From a Figma layout to a live, responsive site on Vercel — here's what I work with and how
-          I take a project from idea to launch.
+          From Figma wireframes to live WordPress websites, Shopify stores, and React web apps —
+          here is the stack I work with and how I take a project from idea to launch.
         </p>
         <div className="grid grid-cols-2 gap-4 border-t border-outline-variant/20 pt-6 md:grid-cols-4">
           {STATS.map((s) => (
@@ -277,7 +277,7 @@ function Skills() {
         <SectionHead
           eyebrow="Core Skills"
           title="What I Bring"
-          text="Three areas I focus on to build fast, good-looking and responsive websites."
+          text="Three core areas I combine to build custom websites, online stores, and web apps."
         />
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           {PILLARS.map((p) => (
@@ -403,7 +403,7 @@ function Skills() {
         <SectionHead
           eyebrow="Toolkit"
           title="Tools & Technologies"
-          text="The languages, frameworks and tools I use day to day."
+          text="The platforms, languages, and frameworks I use to build and deploy projects."
         />
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {TOOLS.map((t, i) => {
@@ -482,8 +482,8 @@ function Skills() {
             Let's build something great together.
           </h3>
           <p className="mt-2 font-body-md text-body-md text-on-surface-variant">
-            Open to frontend internships, junior roles and freelance websites — from landing pages
-            to React apps.
+            Open to web development roles, internships, and freelance projects — from WordPress and
+            Shopify stores to React web apps.
           </p>
         </div>
         <div className="relative z-10 flex w-full flex-col items-center gap-4 sm:flex-row md:w-auto">

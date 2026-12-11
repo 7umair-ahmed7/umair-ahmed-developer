@@ -9,13 +9,13 @@ import { CONTACT_EMAIL, PROFILE } from "@/data/portfolio";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Hire Umair Ahmed, Frontend Developer" },
+      { title: "Contact — Hire Umair Ahmed, Web Developer" },
       {
         name: "description",
         content:
-          "Contact Umair Ahmed for React JS apps, responsive websites, Figma-to-code work, internships or junior roles.",
+          "Contact Umair Ahmed for WordPress websites, Shopify stores, React JS apps, Figma-to-code work, internships, or developer roles.",
       },
-      { property: "og:title", content: "Contact Umair Ahmed — Frontend Developer" },
+      { property: "og:title", content: "Contact Umair Ahmed — Web Developer" },
       {
         property: "og:description",
         content: "Let's build something great together.",
@@ -29,28 +29,28 @@ export const Route = createFileRoute("/contact")({
 
 const MODES = [
   {
-    t: "React JS Web Apps",
-    d: "Interactive apps with React JS & Tailwind CSS",
+    t: "WordPress & WooCommerce",
+    d: "Custom themes, Elementor websites & online stores",
     s: "Available",
     tone: "border-primary/30 bg-primary/10 text-primary",
   },
   {
-    t: "Responsive Websites",
-    d: "Landing pages & business sites with HTML, CSS & JS",
+    t: "Shopify Storefronts",
+    d: "Store setup, theme customization & responsive sections",
     s: "Available",
     tone: "border-secondary-fixed/30 bg-secondary-fixed/10 text-secondary-fixed",
   },
   {
-    t: "Figma Design to Code",
-    d: "Turning your Figma designs into clean, responsive code",
+    t: "React JS & Frontend",
+    d: "Interactive web apps & responsive sites with React & Tailwind",
     s: "Available",
     tone: "border-primary/30 bg-primary/10 text-primary",
   },
   {
-    t: "Custom WordPress Themes",
-    d: "Content-driven sites with custom themes",
-    s: "Learning",
-    tone: "border-outline-variant/30 bg-outline/20 text-on-surface-variant",
+    t: "Figma Design to Website",
+    d: "Converting your Figma UI/UX designs into live websites",
+    s: "Available",
+    tone: "border-secondary-fixed/30 bg-secondary-fixed/10 text-secondary-fixed",
   },
 ];
 
@@ -71,10 +71,11 @@ const SOCIALS = [
 ];
 
 const SCOPES = [
+  "WordPress / WooCommerce",
+  "Shopify Store",
   "React JS Web App",
+  "Figma to Website",
   "Responsive Website",
-  "Figma to Code",
-  "Landing Page",
   "Job / Internship Offer",
 ];
 const BUDGETS = [
@@ -90,19 +91,19 @@ const FAQ = [
     icon: "code",
     tone: "text-primary",
     q: "What can you build for me?",
-    a: "Responsive websites and landing pages with HTML, CSS and JavaScript, interactive web apps with React JS and Tailwind CSS, and Figma designs turned into clean code.",
+    a: "Complete WordPress and WooCommerce websites, custom WordPress themes, customized Shopify storefronts, responsive React JS & Tailwind web apps, and Figma designs turned into live sites.",
   },
   {
     icon: "schema",
     tone: "text-secondary-fixed",
     q: "How do we work together?",
-    a: "We agree on the pages and features, I plan the layout in Figma (or use your design), build it, test it on every screen size, then deploy it live on Vercel with the code on GitHub.",
+    a: "We define the pages, platform, and features first. I plan the layout in Figma (or work from your design), build and test it across all screen sizes, and launch it on Vercel or live hosting with domain/DNS setup.",
   },
   {
     icon: "public",
     tone: "text-tertiary",
     q: "Do you work remotely?",
-    a: "Yes. I'm based in Sialkot, Pakistan (PKT, UTC+5) and work remotely — my internship at Ezitech Institute was fully remote too.",
+    a: "Yes. I'm based in Sialkot, Pakistan (PKT, UTC+5) and work remotely — all of my internships at Innova Corex Institute and Ezitech Institute were fully remote.",
   },
 ];
 
@@ -193,14 +194,15 @@ function Contact() {
         <section className="max-w-4xl space-y-6">
           <div className="inline-flex items-center gap-2.5 rounded-full border border-outline-variant/40 bg-surface-container px-3.5 py-1.5 font-label-sm text-label-sm text-secondary-fixed">
             <PingDot />
-            Open to internships, junior roles &amp; freelance projects
+            Open to web developer roles, internships &amp; freelance projects
           </div>
           <h1 className="font-headline-lg text-headline-lg-mobile tracking-tight text-on-surface md:text-headline-lg">
             Let's build something <span className="text-gradient-accent">great</span> together.
           </h1>
           <p className="max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
-            Whether you need a React app, a responsive website, or someone to turn your Figma design
-            into code — or you have a frontend role to fill — I'd love to hear from you.
+            Whether you need a custom WordPress website, a Shopify store, a React web app, or a
+            Figma design turned into code — or you have a web developer role to fill — I'd love to
+            hear from you.
           </p>
         </section>
 
@@ -322,8 +324,8 @@ function Contact() {
                   </div>
                 </div>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  All my projects — React apps, JavaScript apps and website clones — are public with
-                  live demos, so you can see exactly how I work.
+                  Explore my React apps, JavaScript projects, and responsive web builds with public
+                  repositories and live demos on GitHub.
                 </p>
                 <a
                   href={PROFILE.githubUrl}
@@ -377,7 +379,9 @@ function Contact() {
                     Send Me a Message
                   </h2>
                   <p className="mt-1 font-body-sm text-body-sm text-on-surface-variant">
-                    Tell me about your project or opportunity and I'll get back to you by email.
+                    Tell me about your website, store, or opportunity and I'll get back to you by
+                    email.
+                    
                   </p>
                 </div>
                 <div className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-outline-variant/40 bg-surface-container-high px-3 py-1.5 font-label-sm text-label-sm text-secondary-fixed sm:self-auto">
@@ -537,7 +541,7 @@ function Contact() {
                       id="project-brief"
                       name="brief"
                       rows={4}
-                      placeholder="Describe your project, the pages you need, or the role you're hiring for..."
+                      placeholder="Describe your project, platform preference (WordPress, Shopify, or React), or the role you're hiring for..."
                       className="field resize-y"
                     />
                   </div>
@@ -566,7 +570,8 @@ function Contact() {
                       )}
                     </button>
                     <p className="text-center font-label-sm text-label-sm text-outline">
-                      Your details are only used to reply to you.
+                      {/* Your details are only used to reply to you. */}
+                      Note: This form is currently under testing. Kindly contact on WhatsApp or email.
                     </p>
                   </div>
                 </form>

@@ -13,17 +13,17 @@ import {
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About | Umair Ahmed — Frontend Developer from Sialkot" },
+      { title: "About | Umair Ahmed — Web Developer from Sialkot" },
       {
         name: "description",
         content:
-          "Umair Ahmed's background: frontend internship at Ezitech Institute, education, certifications and skills.",
+          "Umair Ahmed's background: web development internships in WordPress and Frontend, education, certifications, and skills in WordPress, Shopify, and React JS.",
       },
-      { property: "og:title", content: "About Umair Ahmed — Frontend Developer" },
+      { property: "og:title", content: "About Umair Ahmed — Web Developer" },
       {
         property: "og:description",
         content:
-          "Passionate frontend developer skilled in React JS, Tailwind CSS, JavaScript and Figma.",
+          "Web developer skilled in WordPress, Shopify, React JS, Tailwind CSS, JavaScript, and Figma.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -40,7 +40,7 @@ const PRINCIPLES = [
     tone: "text-primary",
     n: "01",
     title: "Responsive by Default",
-    text: "Every page is built to adapt — Flexbox, Grid and media queries so layouts work on any screen size.",
+    text: "Every page is built to adapt — Flexbox, Grid, and media queries so layouts work seamlessly on any screen size.",
     foot: "Mobile to Desktop",
   },
   {
@@ -48,7 +48,7 @@ const PRINCIPLES = [
     tone: "text-secondary-fixed",
     n: "02",
     title: "Modern UI/UX Principles",
-    text: "Clear hierarchy, readable typography and intuitive interactions, planned in Figma before writing code.",
+    text: "Clear hierarchy, readable typography, and intuitive interactions planned in Figma before writing code.",
     foot: "Design in Figma",
   },
   {
@@ -56,16 +56,16 @@ const PRINCIPLES = [
     tone: "text-tertiary",
     n: "03",
     title: "Clean, Versioned Code",
-    text: "Reusable React components, tidy structure and every change tracked with Git and GitHub.",
+    text: "Reusable React components, semantic markup, and every change tracked cleanly with Git and GitHub.",
     foot: "Git & GitHub",
   },
   {
     icon: "school",
     tone: "text-primary-container",
     n: "04",
-    title: "Always Learning",
-    text: "Currently learning to build custom WordPress themes to expand into dynamic, content-driven websites.",
-    foot: "WordPress Themes",
+    title: "CMS & E-Commerce Ready",
+    text: "Building custom WordPress themes, WooCommerce stores, and tailored Shopify sections for dynamic, scalable websites.",
+    foot: "WordPress & Shopify",
   },
 ];
 
@@ -92,15 +92,14 @@ function About() {
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-outline-variant/40 bg-surface-container-high px-3 py-1">
             <Icon name="terminal" className="text-[14px] text-primary" />
             <span className="font-label-sm text-label-sm uppercase tracking-wider text-primary">
-              Frontend Developer · React JS · Tailwind CSS · Figma
+              Web Developer · WordPress · Shopify · React JS · Figma
             </span>
           </div>
           <h1 className="mb-8 font-headline-lg text-headline-lg-mobile tracking-tight text-on-surface sm:text-headline-lg md:font-display md:text-display">
-            Turning designs into responsive, user-friendly websites.
+            Turning designs into responsive websites &amp; online stores.
           </h1>
           <p className="max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
-            I'm Umair Ahmed, a frontend developer from Sialkot, Pakistan — always eager to learn and
-            committed to delivering high-quality work.
+            I'm Umair Ahmed, a web developer from Sialkot, Pakistan with 1+ year of hands-on experience building WordPress sites, Shopify storefronts, and modern React web applications.
           </p>
         </div>
       </section>
@@ -117,20 +116,16 @@ function About() {
               <h2 className="font-headline-md text-headline-md text-on-surface">About Me</h2>
               <div className="space-y-4 font-body-md text-body-md leading-relaxed text-on-surface-variant">
                 <p>
-                  I'm a passionate frontend developer skilled in HTML, CSS, Tailwind CSS,
-                  JavaScript, React JS and Figma, with a strong understanding of responsive web
-                  design and modern UI/UX principles.
+                  I'm a web developer skilled in HTML5, CSS3, Tailwind CSS, JavaScript, React JS, WordPress, Shopify, and Figma — with a strong focus on responsive web design and modern UI/UX principles.
                 </p>
                 <p>
-                  I completed a hands-on internship at{" "}
-                  <strong className="font-medium text-on-surface">Ezitech Institute</strong>, where
-                  I contributed to multiple projects and gained experience deploying applications
-                  with Vercel. I use Git and GitHub for version control on everything I build.
+                  I completed remote internships in frontend and WordPress development at{" "}
+                  <strong className="font-medium text-on-surface">Ezitech Institute</strong> and{" "}
+                  <strong className="font-medium text-on-surface">Innova Corex Institute</strong>, where I built custom WordPress themes, e-commerce storefronts, and responsive web applications deployed via Vercel and shared hosting.
                 </p>
                 <p>
-                  Right now I'm learning to build{" "}
-                  <strong className="font-medium text-on-surface">custom WordPress themes</strong>{" "}
-                  to expand my capabilities into dynamic, content-driven website development.
+                  Currently pursuing a{" "}
+                  <strong className="font-medium text-on-surface">BS in Computer Science at UMT Sialkot</strong>, I enjoy converting Figma wireframes into clean, maintainable websites and helping businesses establish a strong online presence.
                 </p>
               </div>
             </div>
@@ -144,9 +139,9 @@ function About() {
                 </div>
               </div>
               <div>
-                <div className="font-headline-sm text-headline-sm text-secondary-fixed">6 mo</div>
+                <div className="font-headline-sm text-headline-sm text-secondary-fixed">1+ yr</div>
                 <div className="font-label-sm text-label-sm text-on-surface-variant">
-                  Internship
+                  Hands-On Exp.
                 </div>
               </div>
               <div>
@@ -182,7 +177,7 @@ function About() {
               <div className="mt-3 space-y-3 border-t border-veil/5 p-4 font-label-md text-label-md text-on-surface-variant">
                 <div className="flex items-center justify-between gap-4">
                   <span className="text-outline">Focus</span>
-                  <span className="text-right text-on-surface">React JS, Tailwind CSS, Figma</span>
+                  <span className="text-right text-on-surface">WordPress, Shopify, React JS</span>
                 </div>
                 <div className="flex items-center justify-between gap-4">
                   <span className="text-outline">GitHub</span>
@@ -230,7 +225,7 @@ function About() {
             </h2>
           </div>
           <p className="mt-4 max-w-md font-body-md text-body-md text-on-surface-variant md:mt-0">
-            The habits I bring to every project, big or small.
+            The habits I bring to every website, store, and web app.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -300,7 +295,7 @@ function About() {
                 ))}
               </ul>
               <p className="mb-3 font-body-sm text-body-sm text-on-surface-variant">
-                Key projects: Avo Clone, Cafedine Clone, Hepta Clone —{" "}
+                Featured projects across WordPress, Shopify, and React —{" "}
                 <Link to="/work" className="text-primary hover:text-secondary-fixed">
                   see them on the Work page
                 </Link>
@@ -325,13 +320,13 @@ function About() {
                 <div className="flex flex-col justify-between gap-2 md:flex-row md:items-center">
                   <div>
                     <span className="font-label-sm text-label-sm uppercase tracking-wider text-outline">
-                      Graduated {e.year}
+                      {e.year}
                     </span>
                     <h3 className="font-headline-sm text-headline-sm text-on-surface">{e.title}</h3>
                     <p className="font-body-md text-body-md text-primary">{e.school}</p>
                   </div>
                   <div className="self-start rounded border border-secondary-fixed/30 bg-secondary-fixed/10 px-3 py-1 font-label-sm text-label-sm text-secondary-fixed md:self-auto">
-                    Score: {e.score}
+                    {e.score}
                   </div>
                 </div>
               </div>
@@ -408,17 +403,21 @@ function About() {
             <div className="mb-6 space-y-2 rounded-lg border border-outline-variant/30 bg-surface-container-lowest p-4 font-label-sm text-label-sm">
               <div className="flex justify-between gap-4 text-outline">
                 <span>ROLE</span>
-                <span className="text-right text-on-surface">Frontend Developer</span>
+                <span className="text-right text-on-surface">Web Developer</span>
               </div>
               <div className="flex justify-between gap-4 text-outline">
                 <span>STACK</span>
                 <span className="text-right text-secondary-fixed">
-                  React JS · Tailwind CSS · JavaScript
+                  WordPress · Shopify · React JS
                 </span>
               </div>
               <div className="flex justify-between gap-4 text-outline">
                 <span>EXPERIENCE</span>
-                <span className="text-right text-on-surface">Ezitech Internship (2025)</span>
+                <span className="text-right text-on-surface">Ezitech &amp; Innova Corex (2025)</span>
+              </div>
+              <div className="flex justify-between gap-4 text-outline">
+                <span>EDUCATION</span>
+                <span className="text-right text-on-surface">BSCS — UMT Sialkot</span>
               </div>
               <div className="flex justify-between gap-4 text-outline">
                 <span>LOCATION</span>
@@ -463,7 +462,7 @@ function About() {
               Have a project or role in mind?
             </h2>
             <p className="max-w-xl font-body-md text-body-md text-on-surface-variant">
-              I'm open to frontend internships, junior roles and freelance website projects.
+              I'm open to web development roles, internships, and freelance WordPress, Shopify, or React projects.
             </p>
           </div>
           <Link

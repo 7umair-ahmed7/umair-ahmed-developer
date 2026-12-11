@@ -19,7 +19,7 @@ export function SiteFooter() {
               Umair Ahmed // Web Developer
             </span>
             <p className="mt-1 font-body-sm text-body-sm text-on-surface-variant">
-              React JS • Tailwind CSS • Figma • Sialkot, Pakistan
+              WordPress • Shopify • React JS • Figma • Sialkot, Pakistan
             </p>
           </div>
           <nav
