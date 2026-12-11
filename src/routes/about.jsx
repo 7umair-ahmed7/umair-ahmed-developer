@@ -132,7 +132,7 @@ function About() {
             <div className="mt-8 grid grid-cols-3 gap-4 border-t border-outline-variant/30 pt-8">
               <div>
                 <div className="font-headline-sm text-headline-sm text-primary">
-                  {WORK_PROJECTS.length}+
+                  25+
                 </div>
                 <div className="font-label-sm text-label-sm text-on-surface-variant">
                   Projects Built
