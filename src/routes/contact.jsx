@@ -200,9 +200,7 @@ function Contact() {
             Let's build something <span className="text-gradient-accent">great</span> together.
           </h1>
           <p className="max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
-            Whether you need a custom WordPress website, a Shopify store, a React web app, or a
-            Figma design turned into code — or you have a web developer role to fill — I'd love to
-            hear from you.
+            Whether you need a custom WordPress website, a Shopify store, a React web app, or a Figma design turned into code, or you have a web developer role to fill, I'd love to hear from you.
           </p>
         </section>
 

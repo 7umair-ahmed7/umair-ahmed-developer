@@ -93,7 +93,7 @@ const PHASES = [
     n: "02",
     word: "Two",
     title: "Design in Figma",
-    text: "Create clean wireframes and UI layouts in Figma — or work directly from your existing brand design.",
+    text: "Create clean wireframes and UI layouts in Figma or work directly from your existing brand design.",
     tags: ["Wireframes", "UI/UX Layout", "Responsive Plan"],
     out: "Approved design ready for development",
   },
@@ -482,7 +482,7 @@ function Skills() {
             Let's build something great together.
           </h3>
           <p className="mt-2 font-body-md text-body-md text-on-surface-variant">
-            Open to web development roles, internships, and freelance projects — from WordPress and
+            Open to web development roles, internships, and freelance projects from WordPress and
             Shopify stores to React web apps.
           </p>
         </div>

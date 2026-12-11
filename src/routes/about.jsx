@@ -116,7 +116,7 @@ function About() {
               <h2 className="font-headline-md text-headline-md text-on-surface">About Me</h2>
               <div className="space-y-4 font-body-md text-body-md leading-relaxed text-on-surface-variant">
                 <p>
-                  I'm a web developer skilled in HTML5, CSS3, Tailwind CSS, JavaScript, React JS, WordPress, Shopify, and Figma — with a strong focus on responsive web design and modern UI/UX principles.
+                  I'm a web developer skilled in HTML5, CSS3, Tailwind CSS, JavaScript, React JS, WordPress, Shopify, and Figma, with a strong focus on responsive web design and modern UI/UX principles.
                 </p>
                 <p>
                   I completed remote internships in frontend and WordPress development at{" "}

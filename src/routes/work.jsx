@@ -43,7 +43,7 @@ function Work() {
         </h1>
         <p className="max-w-3xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
           WordPress websites and custom themes, React and JavaScript apps, and responsive web
-          builds from my internships at Innova Corex Institute and Ezitech Institute — complete
+          builds from my internships at Innova Corex Institute and Ezitech Institute, complete
           with live demos, UI screenshots, and GitHub source code.
         </p>
       </section>

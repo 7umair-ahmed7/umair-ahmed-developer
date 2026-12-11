@@ -123,7 +123,7 @@ function Home() {
             <span className="text-gradient-hero"> fast, responsive</span> websites<br />
           </h1>
           <p className="max-w-2xl font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
-            Web Developer with 1+ year of hands-on experience crafting custom WordPress websites, Shopify storefronts, and modern React.js web applications—from Figma UI/UX designs to live deployment.
+            Web Developer with 1+ year of hands-on experience crafting custom WordPress websites, Shopify storefronts, and modern React.js web applications from Figma UI/UX designs to live deployment.
           </p>
           <div className="flex flex-wrap items-center gap-4 pt-4">
             <a
@@ -213,7 +213,7 @@ function Home() {
             </h2>
           </div>
           <p className="max-w-md font-body-md text-body-md text-on-surface-variant">
-            A few things I've built — from WordPress sites and custom themes to React apps and responsive web clones.
+            A few things I've built from WordPress sites and custom themes to React apps and responsive web clones.
           </p>
         </div>
         <div className="flex flex-col gap-12">
@@ -377,7 +377,7 @@ function Home() {
                 {EXPERIENCE[0].company} • {EXPERIENCE[0].place}
               </p>
               <p className="mt-4 font-body-md text-body-md leading-relaxed text-on-surface-variant">
-                Completed remote internships in WordPress and Frontend Web Development at Innova Corex Institute and Ezitech Institute — building custom WordPress themes, e-commerce stores, and responsive web applications.
+                Completed remote internships in WordPress and Frontend Web Development at Innova Corex Institute and Ezitech Institute, building custom WordPress themes, e-commerce stores, and responsive web applications.
               </p>
             </div>
             <div className="flex items-center gap-4 lg:col-span-4 lg:justify-end">
@@ -454,7 +454,7 @@ function HomeContact() {
           </div>
           <h2 className="font-headline-lg text-headline-lg-mobile font-bold text-on-surface md:text-headline-lg">
             Let's work together. <br />
-            <span className="text-primary">Web Developer — WordPress, Shopify &amp; React</span>
+            <span className="text-primary">Web Developer | WordPress, Shopify &amp; React</span>
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
             Need a custom WordPress website, a Shopify store, a React web app, or a Figma design turned into code? Send me a message and tell me about your project.
