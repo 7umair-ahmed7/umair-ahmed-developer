@@ -9,7 +9,7 @@ import { CONTACT_EMAIL, PROFILE } from "@/data/portfolio";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Hire Umair Ahmed, Web Developer" },
+      { title: "Contact | Hire Umair Ahmed, Web Developer" },
       {
         name: "description",
         content:

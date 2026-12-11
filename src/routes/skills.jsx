@@ -4,7 +4,7 @@ import { Icon } from "@/components/site/Icon";
 export const Route = createFileRoute("/skills")({
   head: () => ({
     meta: [
-      { title: "Skills & Process — Umair Ahmed, Web Developer" },
+      { title: "Skills & Process | Umair Ahmed, Web Developer" },
       {
         name: "description",
         content:

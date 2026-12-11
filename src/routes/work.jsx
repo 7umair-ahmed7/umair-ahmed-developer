@@ -6,7 +6,7 @@ import { PROFILE, WORK_FILTERS, WORK_PROJECTS } from "@/data/portfolio";
 export const Route = createFileRoute("/work")({
   head: () => ({
     meta: [
-      { title: "Projects — Umair Ahmed, Web Developer" },
+      { title: "Projects | Umair Ahmed, Web Developer" },
       {
         name: "description",
         content:
