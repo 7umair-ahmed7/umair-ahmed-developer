@@ -73,64 +73,8 @@ export const WORK_PROJECTS = [
     ],
     driveUrl: "https://drive.google.com/file/d/1GkBAXuF6_dh37ntPBDFnsGabaGGNwMiJ/view?usp=sharing",
   },
- 
-  {
-    title: "Notepad React App",
-    category: "react",
-    categoryLabel: "React JS",
-    image: notepadImg,
-    badgeIcon: "edit_note",
-    badge: "Notes + To-dos",
-    context: "Personal Project",
-    year: "2025",
-    summary:
-      "A multifunctional note-taking and to-do list app built with React.js and Tailwind CSS.",
-    highlights: [
-      "State management with React hooks for notes and tasks",
-      "Dynamic UI updates and instant search across notes",
-    ],
-    stack: ["React JS", "Tailwind CSS", "Hooks"],
-    repo: "https://github.com/7umair-ahmed7/notepad-REACT-JS",
-    live: "https://notepad-react-js.vercel.app",
-  },
- 
-  {
-    title: "Weather App",
-    category: "javascript",
-    categoryLabel: "JavaScript Apps",
-    image: weatherImg,
-    badgeIcon: "cloud",
-    badge: "Live weather API",
-    context: "Personal Project",
-    year: "2025",
-    summary:
-      "A weather app that fetches live data from an external API with city search and error handling.",
-    highlights: [
-      "Fetches live weather data from an external API",
-      "Dynamic city search with clear error states",
-    ],
-    stack: ["JavaScript", "HTML5", "CSS3", "REST API"],
-    repo: "https://github.com/7umair-ahmed7/weather-app-JS",
-    live: "https://weather-app-js-gold-gamma.vercel.app",
-  },
-  {
-    title: "Quiz App",
-    category: "javascript",
-    categoryLabel: "JavaScript Apps",
-    image: quizImg,
-    badgeIcon: "quiz",
-    badge: "Score tracking",
-    context: "Personal Project",
-    year: "2025",
-    summary:
-      "An interactive quiz with dynamic question rendering, score tracking and real-time answer feedback.",
-    highlights: [
-      "Questions rendered dynamically with vanilla JavaScript",
-      "Responsive UI with instant right / wrong feedback",
-    ],
-    stack: ["JavaScript", "HTML5", "CSS3", "DOM"],
-    repo: "https://github.com/7umair-ahmed7/quiz-app-JS",
-  },
+
+
   {
     title: "Avo Clone",
     category: "clone",
@@ -181,6 +125,63 @@ export const WORK_PROJECTS = [
     stack: ["HTML5", "CSS3", "JavaScript"],
     repo: "https://github.com/7umair-ahmed7/hepta-clone",
     live: "https://hepta-clone-mocha.vercel.app",
+  },
+  {
+    title: "Notepad React App",
+    category: "react",
+    categoryLabel: "React JS",
+    image: notepadImg,
+    badgeIcon: "edit_note",
+    badge: "Notes + To-dos",
+    context: "Personal Project",
+    year: "2025",
+    summary:
+      "A multifunctional note-taking and to-do list app built with React.js and Tailwind CSS.",
+    highlights: [
+      "State management with React hooks for notes and tasks",
+      "Dynamic UI updates and instant search across notes",
+    ],
+    stack: ["React JS", "Tailwind CSS", "Hooks"],
+    repo: "https://github.com/7umair-ahmed7/notepad-REACT-JS",
+    live: "https://notepad-react-js.vercel.app",
+  },
+
+  {
+    title: "Weather App",
+    category: "javascript",
+    categoryLabel: "JavaScript Apps",
+    image: weatherImg,
+    badgeIcon: "cloud",
+    badge: "Live weather API",
+    context: "Personal Project",
+    year: "2025",
+    summary:
+      "A weather app that fetches live data from an external API with city search and error handling.",
+    highlights: [
+      "Fetches live weather data from an external API",
+      "Dynamic city search with clear error states",
+    ],
+    stack: ["JavaScript", "HTML5", "CSS3", "REST API"],
+    repo: "https://github.com/7umair-ahmed7/weather-app-JS",
+    live: "https://weather-app-js-gold-gamma.vercel.app",
+  },
+  {
+    title: "Quiz App",
+    category: "javascript",
+    categoryLabel: "JavaScript Apps",
+    image: quizImg,
+    badgeIcon: "quiz",
+    badge: "Score tracking",
+    context: "Personal Project",
+    year: "2025",
+    summary:
+      "An interactive quiz with dynamic question rendering, score tracking and real-time answer feedback.",
+    highlights: [
+      "Questions rendered dynamically with vanilla JavaScript",
+      "Responsive UI with instant right / wrong feedback",
+    ],
+    stack: ["JavaScript", "HTML5", "CSS3", "DOM"],
+    repo: "https://github.com/7umair-ahmed7/quiz-app-JS",
   },
 ];
 
